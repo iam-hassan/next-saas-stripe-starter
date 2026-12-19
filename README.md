@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@mickasmt](https://github.com/mickasmt) in [mickasmt/next-saas-stripe-starter](https://github.com/mickasmt/next-saas-stripe-starter).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # SaaS Starter
 
 An open-source, modular SaaS starter built with Next.js 16, Better Auth, Drizzle, Neon and Stripe. Everything you usually rebuild on day one — auth, organizations, subscriptions, an admin panel, docs, a blog and a changelog — is here, and every part of it can be switched off or deleted for good.
